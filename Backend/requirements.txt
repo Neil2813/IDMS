@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+firebase-admin
+argon2-cffi
+httpx
+python-dotenv
+python-multipart
+python-jose[cryptography]
+google-generativeai
